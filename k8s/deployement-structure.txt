@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: <deployment-name>
+  labels:
+    <key>: <value>
+
+spec:
+  replicas: <number>
+
+  selector:
+    matchLabels:
+      <key>: <value>
+
+  template:
+    metadata:
+      labels:
+        <key>: <value>
+
+    spec:
+      containers:
+        - name: <container-name>
+          image: <image>
+          ports:
+            - containerPort: <port>

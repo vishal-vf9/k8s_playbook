@@ -1,0 +1,18 @@
+apiVersion: v1
+kind: Service
+
+metadata:
+  name: <service-name>
+  labels:
+    <key>: <value>
+
+spec:
+  type: <ClusterIP | NodePort | LoadBalancer>
+
+  selector:
+    <key>: <value>
+
+  ports:
+    - port: <service-port>
+      targetPort: <container-port>
+      nodePort: <node-port>   # only for NodePort

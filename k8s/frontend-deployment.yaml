@@ -1,0 +1,30 @@
+---
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+    name: frontend-deployment
+    labels:
+        app: frontend
+spec:
+    replicas: 1
+
+    selector:
+        matchLabels:
+            app: frontend
+    
+    template: 
+        metadata:
+            name: frontend-deployment
+            labels:
+                app: frontend
+
+    
+
+        spec:
+            containers: 
+            - name: frontend-deployment
+              image: localhost/frontend-app:latest
+              imagePullPolicy: IfNotPresent
+              ports:
+              - containerPort: 50
